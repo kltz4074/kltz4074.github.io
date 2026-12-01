@@ -16,7 +16,7 @@ const target = slug + '-frames';
 {first && <figure class:list={['project-gallery', { 'project-gallery--detail': detail }]} data-gallery>
   <div class="gallery-window" data-tilt={tilt ? '' : undefined}>
     <a class:list={['project-media', { 'detail-cover': detail }]} href={url ?? first.src} id={target}
-      data-project-cover={slug} data-lightbox={detail ? '' : undefined}
+      data-tilt-face={tilt ? '' : undefined} data-project-cover={slug} data-lightbox={detail ? '' : undefined}
       aria-label={detail ? 'Open image: ' + first.alt : title} data-label-ru={detail ? 'Открыть изображение' : undefined}>
       <div class="project-reel">
         {frames.map(({ src, alt }, index) => <div class="project-frame" hidden={index !== 0}>

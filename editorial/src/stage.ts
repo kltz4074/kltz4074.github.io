@@ -19,7 +19,6 @@ const fragmentShader = `
   uniform vec3 spill;
   uniform float progress;
   uniform float direction;
-  uniform vec2 lens;
   varying vec2 frameUv;
 
   vec3 sampleShot(sampler2D shot, vec2 uv, vec2 crop) {
@@ -28,8 +27,6 @@ const fragmentShader = `
 
   void main() {
     vec2 uv = frameUv;
-    vec2 offset = uv - (0.5 + lens * 0.32);
-    uv -= offset * dot(offset, offset) * length(lens) * 0.055;
     float axis = direction > 0.0 ? uv.x : 1.0 - uv.x;
     float edge = mix(-0.25, 1.25, progress) - axis + (uv.y - 0.5) * 0.16;
     float reveal = smoothstep(-0.1, 0.1, edge);
@@ -61,7 +58,6 @@ export async function createStage(canvas: HTMLCanvasElement, sources: string[], 
     spill: { value: new Color('#cfb8ff') },
     progress: { value: 1 },
     direction: { value: 1 },
-    lens: { value: new Vector2() },
   };
   const material = new ShaderMaterial({ uniforms, vertexShader, fragmentShader, toneMapped: false });
   const screen = new Mesh(geometry, material);
@@ -69,8 +65,6 @@ export async function createStage(canvas: HTMLCanvasElement, sources: string[], 
 
   const textures = new Map<number, Promise<Shot>>();
   const loaded = new Set<Shot>();
-  const cursor = new Vector2();
-  const target = new Vector2();
   const distance = 5.6;
   const cutDuration = 480;
   let selected = initial;
@@ -164,8 +158,6 @@ export async function createStage(canvas: HTMLCanvasElement, sources: string[], 
     const dt = previousTime ? MathUtils.clamp(now - previousTime, 0, 40) : 16.7;
     previousTime = now;
     const damping = 1 - Math.exp(-dt / 88);
-    cursor.lerp(target, damping);
-    uniforms.lens.value.copy(cursor);
     travel = MathUtils.lerp(travel, destination, damping);
     const cut = start === undefined ? 1 : MathUtils.clamp((now - start) / cutDuration, 0, 1);
     const ease = MathUtils.smootherstep(cut, 0, 1);
@@ -173,14 +165,14 @@ export async function createStage(canvas: HTMLCanvasElement, sources: string[], 
     uniforms.progress.value = ease;
 
     camera.position.set(
-      cursor.x * .175 + swing * uniforms.direction.value * .23 + travel * .14,
-      cursor.y * .12 - travel * .13,
+      swing * uniforms.direction.value * .23 + travel * .14,
+      -travel * .13,
       distance - travel * .92 - swing * .19,
     );
-    camera.lookAt(cursor.x * .045, 0, 0);
+    camera.lookAt(0, 0, 0);
     renderer.render(scene, camera);
     if (!stage.hasAttribute('data-rendered')) stage.setAttribute('data-rendered', '');
-    if (visible && (cut < 1 || cursor.distanceToSquared(target) > .000003 || Math.abs(travel - destination) > .002)) {
+    if (visible && (cut < 1 || Math.abs(travel - destination) > .002)) {
       raf = requestAnimationFrame(draw);
     }
   }
@@ -238,10 +230,6 @@ export async function createStage(canvas: HTMLCanvasElement, sources: string[], 
       } catch {
         // The current WebGL frame still covers the screen if a later texture fails.
       }
-    },
-    pointer(x: number, y: number) {
-      target.set(x, y);
-      requestFrame();
     },
     scroll(value: number) {
       destination = value;

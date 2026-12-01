@@ -125,6 +125,7 @@ em { font-style: normal; }
   padding-block: 2.75rem;
 }
 .hero-stage {
+  pointer-events: none;
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -244,7 +245,7 @@ em { font-style: normal; }
 .project-gallery { min-width: 0; }
 .work .project-action .arrow { transition: color .2s ease; }
 .work .project-action:is(:hover, :focus-visible) .arrow { color: #624388; }
-.gallery-window { perspective: 1250px; }
+.gallery-window, .hero-stage-window { perspective: 1250px; }
 .project-media { display: block; position: relative; background: #272132; overflow: hidden; aspect-ratio: 1.64; border-radius: var(--radius-media); }
 .project--reverse .project-media { aspect-ratio: 1.35; }
 .project-reel, .project-frame, .project-frame img { position: absolute; inset: 0; width: 100%; height: 100%; }

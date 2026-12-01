@@ -26,16 +26,18 @@ const lighting = new Map([
       {projects.length > 0 && <a class="action hero-scroll" href="#work"><Copy copy={label('Explore my work', 'Смотреть проекты')} /><Arrow direction="down" moving /></a>}
     </div>
     <div class="hero-visual">
-      <div class="hero-stage" aria-hidden="true">
-        <div class="stage-screen">
-          {first
-            ? <img data-stage-still src={first.src} width="1440" height="810" alt="" fetchpriority="high" />
-            : <picture>
-                {site.heroMobile && <source media="(max-width: 700px)" srcset={site.heroMobile} />}
-                <img src={site.hero} alt="" width="1536" height="615" fetchpriority="high" />
-              </picture>}
+      <div class="hero-stage-window" data-tilt aria-hidden="true">
+        <div class="hero-stage" data-tilt-face>
+          <div class="stage-screen">
+            {first
+              ? <img data-stage-still src={first.src} width="1440" height="810" alt="" fetchpriority="high" />
+              : <picture>
+                  {site.heroMobile && <source media="(max-width: 700px)" srcset={site.heroMobile} />}
+                  <img src={site.hero} alt="" width="1536" height="615" fetchpriority="high" />
+                </picture>}
+          </div>
+          {first && <canvas data-stage-canvas></canvas>}
         </div>
-        {first && <canvas data-stage-canvas></canvas>}
       </div>
       {first && <div class="hero-reel">
         <a class="reel-project" data-reel-link href={projectHref(first.project)}>
