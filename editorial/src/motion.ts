@@ -2,6 +2,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import type { createStage } from './stage';
+import './lib/pointer-tilt';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -58,13 +59,6 @@ if (shots.length > 1) {
   });
 }
 
-hero?.addEventListener('pointermove', event => {
-  if (!stage || event.pointerType === 'touch') return;
-  const box = hero.getBoundingClientRect();
-  stage.pointer((event.clientX - box.left) / box.width * 2 - 1, 1 - (event.clientY - box.top) / box.height * 2);
-}, { passive: true });
-hero?.addEventListener('pointerleave', () => stage?.pointer(0, 0));
-
 function tearDown() {
   epoch += 1;
   stageObserver?.disconnect();
@@ -91,7 +85,7 @@ function configureMotion() {
     if (title && !introPlayed && !location.hash && window.scrollY < 70) {
       gsap.timeline({ defaults: { ease: 'power3.out' } })
         .from(title, { yPercent: 90, duration: .86, clearProps: 'transform' }, 0)
-        .fromTo('.hero-stage', { y: 20, clipPath: 'inset(9% 3% round 22px)' }, {
+        .fromTo('.hero-stage-window', { y: 20, clipPath: 'inset(9% 3% round 22px)' }, {
           y: 0, clipPath: 'inset(0% 0% round 0px)', duration: .95, clearProps: 'transform,clipPath',
         }, .06)
         .from('.hero-intro, .hero-scroll, .hero-reel', {
