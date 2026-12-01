@@ -16,7 +16,7 @@ const other = visible.filter(project => !project.featured);
     <Hero projects={featured.length ? featured : visible} />
     {visible.length > 0 && <section class="work page-gutter" id="work" aria-labelledby="work-title">
       <header class="work-heading">
-        <h2 id="work-title"><span class="work-word"><Copy copy={featured.length ? label('Selected work', 'Избранные проекты') : label('Projects')} /></span></h2>
+        <h2 id="work-title"><span class="work-word"><Copy copy={featured.length ? label('My works', 'Избранные проекты') : label('Projects')} /></span></h2>
         <a class="action" href="/projects/"><Copy copy={label('All projects', 'Все проекты')} /><Arrow moving /></a>
       </header>
       {featured.map((project, index) => <Project project={project} reverse={index % 2 === 1} />)}
