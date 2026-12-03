@@ -409,19 +409,6 @@
       }
     }
   ],
-  "devlog": [
-    {
-      "slug": "entry-mx7bxyc6",
-      "title": "test",
-      "media": [],
-      "date": "2026-12-03"
-    },
-    {
-      "slug": "entry-mx7by1z6",
-      "title": "New post",
-      "media": [],
-      "date": "2026-12-03"
-    }
-  ],
+  "devlog": [],
   "now": {}
 }
