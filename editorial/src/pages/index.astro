@@ -30,13 +30,6 @@ const other = visible.filter(project => !project.featured);
         </ul>
       </div>}
     </section>}
-    {sectionEnabled('about') && site.about.en && <section id="about" class="about page-gutter" aria-labelledby="about-title">
-      <h2 id="about-title"><Copy copy={label('About me', 'Обо мне')} /></h2>
-      <div class="about-copy">
-        <Copy copy={site.about} rich />
-        <a class="action" href="/about/"><Copy copy={label('More about me', 'Подробнее обо мне')} /><Arrow moving /></a>
-      </div>
-    </section>}
     {showNow && <section class="home-index page-gutter"><h2><a href="/now/"><Copy copy={label('Now')} /> ↗</a></h2><Copy copy={portfolio.now.body} rich /></section>}
     {sectionEnabled('devlog') && devlog.length > 0 && <section class="home-index page-gutter"><h2><a href="/devlog/"><Copy copy={label('Devlog')} /> ↗</a></h2><ul class="index-list">{devlog.slice(0, 3).map(post => <li><a href={'/devlog/' + post.slug + '/'}><strong>{post.title}</strong><time datetime={post.date}>{post.date}</time><Arrow /></a></li>)}</ul></section>}
   </main>
