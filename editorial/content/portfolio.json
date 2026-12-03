@@ -6,8 +6,8 @@
       "ru": "Я Юджин. Делаю инди-игры, приложения и инструменты."
     },
     "about": {
-      "en": "I like making horror games set in familiar places. I made Frozen Fries on my own and worked on Little Seeds with a team of four. I also built KLPocket to track my budget.",
-      "ru": "Мне нравится делать хорроры, действие которых происходит в знакомых местах. Frozen Fries я сделал сам, а над Little Seeds работал в команде из четырёх человек. Ещё я сделал KLPocket, чтобы следить за своим бюджетом."
+      "en": "Hi! I'm **kltzqu**, an indie game and software developer.\n\nI love making **deeply atmospheric and psychological horror games**, experimenting with unusual ideas, and creating interesting gameplay experiences!\n\nI'm always working on something, whether it's a game, an application, a game engine, or just a random experimental project :)\n\nI enjoy learning new technologies, challenging myself, and turning my ideas into reality.\n\nI became interested in programming and computers at the age of 11, and since then, I've managed to learn **a whole lot** ;)\n\nIf you're interested in learning more about my skills and projects, feel free to check out my [GitHub](https://github.com/kltz4074)!\n\n*For me, development is not just about writing code — it's about creating something meaningful, unique, and memorable.*",
+      "ru": "## Обо мне\n\nПривет! Я **kltzqu**, разработчик инди-игр и программного обеспечения.\n\nМне нравится создавать **очень атмосферные и психологические хорроры**, экспериментировать с необычными идеями и создавать интересный игровой опыт!\n\nЯ всегда над чем-то работаю, будь то игра, приложение, игровой движок или просто какой-нибудь экспериментальный проект :)\n\nМне нравится изучать новые технологии, бросать вызов самому себе и воплощать свои идеи в реальность.\n\nЯ начал увлекаться программированием и компьютерами с 11 лет, и за это время успел научиться **реально многому** ;)\n\nЕсли вам интересно узнать больше о моих навыках и проектах, можете заглянуть на мой [GitHub](https://github.com/kltz4074)!\n\n*Для меня разработка — это не просто написание кода, а возможность создавать что-то значимое, уникальное и запоминающееся.*"
     },
     "avatar": "/media/mark.webp",
     "hero": "/media/hero.webp",
@@ -48,8 +48,8 @@
       },
       {
         "label": "Email",
-        "value": "kltzqu@gmail.com",
-        "url": "mailto:kltzqu@gmail.com"
+        "url": "mailto:kltzqu@gmail.com",
+        "value": "kltzqu@gmail.com"
       }
     ],
     "navigation": [
@@ -90,23 +90,10 @@
     {
       "slug": "little-seeds",
       "title": "Little Seeds",
-      "summary": {
-        "en": "You take orders at a computer, grow plants and deliver them. Then the plants start acting strange.",
-        "ru": "Ты принимаешь заказы за компьютером, выращиваешь растения и доставляешь их. Потом растения начинают вести себя странно."
-      },
       "body": {
         "en": "I led development and worked on the game design. There were four of us on the team, and we made the game for My First Game Jam.",
         "ru": "Я руководил разработкой и занимался геймдизайном. Нас было четверо, и мы сделали игру для My First Game Jam."
       },
-      "status": "Released",
-      "category": "Games",
-      "tech": [
-        "Unity",
-        "C#"
-      ],
-      "role": "Lead developer / game design",
-      "created": "March 2026",
-      "featured": true,
       "cover": "/media/seeds-01.webp",
       "media": [
         {
@@ -122,34 +109,33 @@
           "alt": "A close-up of the computer screen"
         }
       ],
+      "summary": {
+        "en": "You take orders at a computer, grow plants and deliver them. Then the plants start acting strange.",
+        "ru": "Ты принимаешь заказы за компьютером, выращиваешь растения и доставляешь их. Потом растения начинают вести себя странно."
+      },
+      "role": "Lead developer / game design",
+      "category": "Games",
+      "status": "Released",
       "links": [
         {
           "label": "Play on itch.io",
           "url": "https://kltzqu.itch.io/little-seeds"
         }
-      ]
+      ],
+      "tech": [
+        "Unity",
+        "C#"
+      ],
+      "featured": true,
+      "created": "March 2026"
     },
     {
       "slug": "frozen-fries",
       "title": "Frozen Fries",
-      "summary": {
-        "en": "My first released game is a short horror about a bag of frozen fries. It started with a dream someone posted on Reddit.",
-        "ru": "Моя первая выпущенная игра — короткий хоррор о пакете замороженной картошки фри. Идея пришла из сна, которым кто-то поделился на Reddit."
-      },
       "body": {
         "en": "I worked on it from early 2025 to January 2026. The first version took place in a small room with a character who lived in isolation. I built the game in Unity and used Blender for the 3D models.",
         "ru": "Я работал над игрой с начала 2025-го до января 2026-го. Действие первой версии происходило в маленькой комнате, где герой жил в изоляции. Игру я сделал в Unity, а 3D-модели — в Blender."
       },
-      "status": "Released",
-      "category": "Games",
-      "tech": [
-        "Unity",
-        "C#",
-        "Blender"
-      ],
-      "role": "Solo developer / game design",
-      "created": "2025 — January 2026",
-      "featured": true,
       "cover": "/media/fries-01.webp",
       "media": [
         {
@@ -165,135 +151,137 @@
           "alt": "A doorway in near-total darkness"
         }
       ],
+      "summary": {
+        "en": "My first released game is a short horror about a bag of frozen fries. It started with a dream someone posted on Reddit.",
+        "ru": "Моя первая выпущенная игра — короткий хоррор о пакете замороженной картошки фри. Идея пришла из сна, которым кто-то поделился на Reddit."
+      },
+      "role": "Solo developer / game design",
+      "category": "Games",
+      "status": "Released",
       "links": [
         {
           "label": "Play on itch.io",
           "url": "https://kltzqu.itch.io/frozen-fries"
         }
-      ]
+      ],
+      "tech": [
+        "Unity",
+        "C#",
+        "Blender"
+      ],
+      "featured": true,
+      "created": "2025 — January 2026"
     },
     {
       "slug": "the-dev-blog",
       "title": "The Dev Blog",
-      "summary": {
-        "en": "I’m making a first-person psychological horror game set in an apartment. The computer at the desk has three working monitors.",
-        "ru": "Я делаю психологический хоррор от первого лица. Действие происходит в квартире, а у компьютера на столе три рабочих монитора."
-      },
       "body": {
         "en": "I built BackOS for the computer inside the game. When you sit at the desk, you can switch your view between the three monitors, open apps and drag their windows from one screen to another.",
         "ru": "Я сделал BackOS для компьютера внутри игры. Если сесть за стол, можно переводить взгляд между тремя мониторами, открывать приложения и перетаскивать окна с одного экрана на другой."
       },
-      "status": "In development",
+      "cover": "/media/dev-blog-01.webp",
+      "media": [],
+      "summary": {
+        "en": "I’m making a first-person psychological horror game set in an apartment. The computer at the desk has three working monitors.",
+        "ru": "Я делаю психологический хоррор от первого лица. Действие происходит в квартире, а у компьютера на столе три рабочих монитора."
+      },
+      "role": "Game direction / code",
       "category": "Games",
+      "status": "In development",
+      "links": [],
       "tech": [
         "Unity",
         "C#",
         "HDRP"
       ],
-      "role": "Game direction / code",
-      "created": "2026 — Now",
       "featured": true,
-      "cover": "/media/dev-blog-01.webp",
-      "media": [],
-      "links": []
+      "created": "2026 — Now"
     },
     {
       "slug": "backos",
       "title": "BackOS",
-      "summary": {
-        "en": "I built an in-game desktop for The Dev Blog. You can open apps and move their windows across the monitors.",
-        "ru": "Я сделал рабочий стол компьютера внутри The Dev Blog. На нём можно открывать приложения и перетаскивать окна между мониторами."
-      },
       "body": {
         "en": "I’m using Unity UI to handle input on the displays. The system also moves the player’s camera to follow the interface when needed.",
         "ru": "Для работы с мониторами я использую Unity UI. При необходимости система переводит камеру игрока туда, где он взаимодействует с интерфейсом."
       },
-      "status": "In development",
+      "cover": "",
+      "media": [],
+      "hidden": true,
+      "summary": {
+        "en": "I built an in-game desktop for The Dev Blog. You can open apps and move their windows across the monitors.",
+        "ru": "Я сделал рабочий стол компьютера внутри The Dev Blog. На нём можно открывать приложения и перетаскивать окна между мониторами."
+      },
+      "role": "Systems / UI",
       "category": "Tools",
+      "status": "In development",
+      "links": [],
       "tech": [
         "Unity",
         "C#",
         "UGUI"
       ],
-      "role": "Systems / UI",
-      "created": "July 2026 — Now",
       "featured": false,
-      "cover": "",
-      "media": [],
-      "links": [],
-      "hidden": true
+      "created": "July 2026 — Now"
     },
     {
       "slug": "pillars",
       "title": "Pillars",
-      "summary": {
-        "en": "I built a map editor and match system for Minecraft so multiplayer arenas can be reused.",
-        "ru": "Я сделал редактор карт и систему матчей для Minecraft, чтобы на одних и тех же аренах можно было играть снова."
-      },
       "body": {
         "en": "The Paper plugin keeps building and matches in separate worlds. It supports undo, redo and schematic export, and can run several matches in parallel.",
         "ru": "Плагин для Paper держит строительство и матчи в отдельных мирах. В нём есть отмена и повтор действий, экспорт схем и возможность запускать несколько матчей параллельно."
       },
-      "status": "Released",
+      "cover": "",
+      "media": [],
+      "summary": {
+        "en": "I built a map editor and match system for Minecraft so multiplayer arenas can be reused.",
+        "ru": "Я сделал редактор карт и систему матчей для Minecraft, чтобы на одних и тех же аренах можно было играть снова."
+      },
+      "role": "Plugin architecture",
       "category": "Tools",
+      "status": "Released",
+      "links": [],
       "tech": [
         "Paper",
         "Java",
         "Maven"
       ],
-      "role": "Plugin architecture",
-      "created": "2026",
       "featured": false,
-      "cover": "",
-      "media": [],
-      "links": []
+      "created": "2026"
     },
     {
       "slug": "pointengine",
       "title": "PointEngine",
-      "summary": {
-        "en": "I’m building a 3D game engine in C++ and OpenGL.",
-        "ru": "Я пишу трёхмерный игровой движок на C++ и OpenGL."
-      },
-      "status": "In development",
-      "category": "Tools",
-      "tech": [
-        "C++",
-        "OpenGL"
-      ],
-      "links": [
-        {
-          "label": "View source",
-          "url": "https://github.com/kltz4074/PointEngine"
-        }
-      ],
       "cover": "/media/pointengine.webp",
       "media": [
         {
           "src": "/media/pointengine.webp",
           "alt": "Screenshot from PointEngine’s repository"
         }
+      ],
+      "summary": {
+        "en": "I’m building a 3D game engine in C++ and OpenGL.",
+        "ru": "Я пишу трёхмерный игровой движок на C++ и OpenGL."
+      },
+      "category": "Tools",
+      "status": "In development",
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/kltz4074/PointEngine"
+        }
+      ],
+      "tech": [
+        "C++",
+        "OpenGL"
       ]
     },
     {
       "slug": "machinelearning",
       "title": "MachineLearning",
-      "summary": {
-        "en": "I trained an agent to reach a target marked by a red circle in a 2D simulation.",
-        "ru": "Я обучил агента добираться до красного круга в двумерной симуляции."
-      },
       "body": {
         "en": "I used Pygame for the simulation and TensorFlow to train the agent. In the demo below, you can see how it moves toward the red target.",
         "ru": "Симуляцию я сделал на Pygame, а для обучения агента использовал TensorFlow. На видео видно, как он движется к красной цели."
       },
-      "status": "Prototype",
-      "category": "Experiments",
-      "tech": [
-        "Python",
-        "Pygame",
-        "NumPy",
-        "TensorFlow"
-      ],
       "cover": "/media/machinelearning.webp",
       "media": [
         {
@@ -305,58 +293,57 @@
           "alt": "MachineLearning agent moving toward the target"
         }
       ],
+      "summary": {
+        "en": "I trained an agent to reach a target marked by a red circle in a 2D simulation.",
+        "ru": "Я обучил агента добираться до красного круга в двумерной симуляции."
+      },
+      "category": "Experiments",
+      "status": "Prototype",
       "links": [
         {
           "label": "View source",
           "url": "https://github.com/kltz4074/MachineLearning"
         }
+      ],
+      "tech": [
+        "Python",
+        "Pygame",
+        "NumPy",
+        "TensorFlow"
       ]
     },
     {
       "slug": "fll-lib",
       "title": "fll_lib",
-      "summary": {
-        "en": "I built a MicroPython library for controlling LEGO SPIKE Prime robots and testing their programs without the hub.",
-        "ru": "Я написал библиотеку на MicroPython для управления роботами LEGO SPIKE Prime и проверки их программ без контроллера."
-      },
       "body": {
         "en": "The library uses the gyro to keep the robot on course and estimates its position from wheel rotations. It also controls motorized attachments. I added a simulator so I could run the same code on my computer.",
         "ru": "Библиотека удерживает курс по гироскопу, оценивает положение робота по вращению колёс и управляет механизмами с моторами. Я добавил симулятор, чтобы запускать тот же код на компьютере."
       },
-      "status": "Prototype",
+      "summary": {
+        "en": "I built a MicroPython library for controlling LEGO SPIKE Prime robots and testing their programs without the hub.",
+        "ru": "Я написал библиотеку на MicroPython для управления роботами LEGO SPIKE Prime и проверки их программ без контроллера."
+      },
       "category": "Tools",
-      "tech": [
-        "MicroPython",
-        "Pybricks",
-        "LEGO SPIKE Prime"
-      ],
+      "status": "Prototype",
       "links": [
         {
           "label": "View source",
           "url": "https://github.com/kltz4074/fll_lib"
         }
+      ],
+      "tech": [
+        "MicroPython",
+        "Pybricks",
+        "LEGO SPIKE Prime"
       ]
     },
     {
       "slug": "klpocket",
-      "title": "KLPocket",
-      "summary": {
-        "en": "I built KLPocket to track spending, savings and budgets across currencies.",
-        "ru": "Я сделал KLPocket, чтобы следить за расходами, сбережениями и бюджетом в разных валютах."
-      },
-      "status": "In development",
-      "category": "Applications",
-      "links": [
-        {
-          "label": "Open KLPocket",
-          "url": "https://klpocket.com/"
-        }
-      ],
+      "title": "klpocket",
       "body": {
         "en": "The app supports accounts in different currencies, transfers between them and budgets split into envelopes. You can try it in the browser as a guest.",
         "ru": "В приложении есть счета в разных валютах, переводы между ними и распределение бюджета по конвертам. Его можно попробовать в браузере в гостевом режиме."
       },
-      "featured": true,
       "cover": "/media/klpocket-landing.webp",
       "media": [
         {
@@ -367,7 +354,21 @@
           "src": "/media/klpocket-guest.webp",
           "alt": "KLPocket dashboard in guest mode"
         }
-      ]
+      ],
+      "summary": {
+        "en": "I built KLPocket to track spending, savings and budgets across currencies.",
+        "ru": "Я сделал KLPocket, чтобы следить за расходами, сбережениями и бюджетом в разных валютах."
+      },
+      "role": "solo developer",
+      "category": "Applications",
+      "status": "In development",
+      "links": [
+        {
+          "label": "Open KLPocket",
+          "url": "https://klpocket.com/"
+        }
+      ],
+      "featured": true
     }
   ],
   "lab": [
@@ -408,6 +409,19 @@
       }
     }
   ],
-  "devlog": [],
+  "devlog": [
+    {
+      "slug": "entry-mx7bxyc6",
+      "title": "test",
+      "media": [],
+      "date": "2026-12-03"
+    },
+    {
+      "slug": "entry-mx7by1z6",
+      "title": "New post",
+      "media": [],
+      "date": "2026-12-03"
+    }
+  ],
   "now": {}
 }
