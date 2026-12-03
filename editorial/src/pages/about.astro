@@ -4,14 +4,100 @@ import Base from '../layouts/Base.astro';
 import Copy from '../components/Copy.astro';
 import Media from '../components/Media.astro';
 import { site, sectionEnabled } from '../lib/portfolio';
+
+const enabled = sectionEnabled('about');
 ---
-<Base title="About" seo={site.pageSeo?.about} noindex={!sectionEnabled('about')}>
-  <main id="main" class="page-gutter interior" tabindex="-1">
-    <h1><Copy copy={label("About me", "Обо мне")} /></h1>
-    {sectionEnabled('about') && <>
-      <img class="profile-photo" src={site.avatar} width="128" height="128" alt={site.name} />
-      <section class="prose"><Copy copy={site.about} rich /></section>
-      <Media frames={site.aboutMedia ?? []} />
-    </>}
+<Base title="About" seo={site.pageSeo?.about} noindex={!enabled}>
+  <main id="main" class="page-gutter about-page" tabindex="-1">
+    <div class="about-spread">
+      <header class="about-heading">
+        <h1><Copy copy={label('About me', 'Обо мне')} /></h1>
+        {enabled && <img class="profile-photo" src={site.avatar} width="128" height="128" alt={site.name} />}
+      </header>
+      {enabled && <div class="prose biography"><Copy copy={site.about} rich /></div>}
+    </div>
+    {enabled && <Media frames={site.aboutMedia ?? []} />}
   </main>
 </Base>
+
+<style>
+  .about-page {
+    padding-block: clamp(2rem, 5vw, 5.5rem);
+  }
+
+  .about-spread {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: clamp(2.5rem, 6vw, 7rem);
+    max-width: 78rem;
+    margin-inline: auto;
+  }
+
+  .about-heading {
+    display: grid;
+    justify-items: start;
+    gap: clamp(1.25rem, 3vw, 2.75rem);
+  }
+
+  .about-heading h1 {
+    color: var(--accent);
+    font: 650 clamp(2.5rem, 5.2vw, 5.75rem) / 1.06 var(--display);
+    letter-spacing: -.04em;
+    max-inline-size: 6ch;
+    text-wrap: balance;
+  }
+
+  .profile-photo {
+    inline-size: clamp(6rem, 12vw, 10rem);
+    block-size: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  .biography {
+    margin: 0;
+    font-size: clamp(1rem, 1.25vw, 1.1875rem);
+    color: var(--ink-muted);
+  }
+
+  .biography :global(p:first-child) {
+    color: var(--ink);
+    font-size: clamp(1.4rem, 2.2vw, 2.125rem);
+    line-height: 1.35;
+    letter-spacing: -.025em;
+    padding-bottom: .8em;
+    border-bottom: 1px solid var(--paper-rule);
+  }
+
+  .biography :global(p:last-child) {
+    margin-bottom: 0;
+  }
+
+  .biography :global(strong),
+  .biography :global(a) {
+    color: var(--ink);
+  }
+
+  @media (max-width: 700px) {
+    .about-spread {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.75rem;
+    }
+
+    .about-heading {
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .about-heading h1 {
+      font-size: clamp(1.85rem, 7.75vw, 3.5rem);
+      max-inline-size: none;
+    }
+
+    .profile-photo {
+      inline-size: clamp(3.5rem, 14vw, 5rem);
+    }
+  }
+</style>
